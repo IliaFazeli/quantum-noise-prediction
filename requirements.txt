@@ -1,0 +1,8 @@
+
+qiskit==1.4.5
+qiskit-addon-sqd==0.11.0
+qiskit-ibm-runtime==0.40.1
+mitiq==0.47.0
+matplotlib==3.10.7
+tqdm==4.67.1
+torch==2.3.0
